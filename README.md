@@ -1,22 +1,17 @@
-# Hi, I'm Pablo 👋
+### Pablo Regidor García
 
-Software Engineering student focused on Blue Team / SOC.
+    Computer Engineering student (Software Engineering track, University of Huelva) focused on defensive security operations (**Tier 1 SOC / Blue Team**).
 
-- 🔭 Studying: CCNA (Dec 2026) → BTL1 → SC-200
-- 🛡 Working through the TryHackMe SOC Level 1 path — writeups in [tryhackme-writeups](https://github.com/pabloregidor/tryhackme-writeups)
-- 📫 Contact: pblo.regidor@gmail.com
+    #### Current Focus
+    - **Blue Team & SOC Operations:** alert triage, log analysis (`access.log`, `auth.log`), PCAP inspection, phishing analysis, and MITRE ATT&CK mapping.
+    - **Hands-on Practice:** TryHackMe **SOC Level 1** learning path, documenting incident-style investigations in [`tryhackme-writeups`](https://github.com/pabloregidor/tryhackme-writeups).
+    - **Networking:** Cisco Networking Academy — **CCNAv7: Enterprise Networking, Security, and Automation (ENSA)** *(in progress)*.
+    - **Next Target:** **Blue Team Level 1 (BTL1)** preparation *(planned)* and a standalone SIEM/EDR home lab.
 
-<!--
-**pabloregidor/pabloregidor** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+    #### Featured Repositories
+    - [`tryhackme-writeups`](https://github.com/pabloregidor/tryhackme-writeups) — Incident-style SOC & Blue Team writeups with investigation timelines, defanged IoCs, MITRE ATT&CK mapping, and remediation guidance.
+    - [`simple-rent-app`](https://github.com/pabloregidor/simple-rent-app) — Jakarta EE 10 / Java 11 web application with RBAC (`USER`, `PROP`, `ADMIN`) and a documented security self-audit (`MD5` → `BCrypt`).
+    - [`app-gestion-gimnasio`](https://github.com/pabloregidor/app-gestion-gimnasio) — Java 17 MVC desktop application with Hibernate/JPA and reproducible `MariaDB` deployment via Docker Compose.
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+    #### Contact
+    - LinkedIn: [linkedin.com/in/pabloregidor](https://www.linkedin.com/in/pabloregidor)
